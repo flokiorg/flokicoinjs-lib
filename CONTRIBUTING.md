@@ -2,6 +2,19 @@
 [//]: # (This is partially derived from https://github.com/bitcoin/bitcoin/blob/6579d80572d2d33aceabbd3db45a6a9f809aa5e3/CONTRIBUTING.md)
 
 # Contributing to flokicoinjs-lib
+
+## Sending a change
+
+This repository lives on Flokicoin's own git server, `grasp.flokicoin.org`. Pull requests, reviews and
+merges happen there; the GitHub copy is a read-only mirror of `main` and takes no pull requests.
+
+1. Install [ngit](https://ngit.dev) and log in with your Nostr key: `ngit login`.
+2. Clone: `git clone nostr://npub1lfwkfe3kt60wa3nqeysmwz3t7h7n3p0zpruqd7yzlqf500rnp68qxzkjuj/grasp.flokicoin.org/flokicoinjs-lib`
+3. Work on a branch named `pr/<what-it-does>`, commit, then open the pull request:
+   `git push -u origin pr/<what-it-does>`. The first commit's message becomes its title.
+4. Update it after review with `git push`; the maintainers merge it on grasp, and GitHub follows.
+
+Questions go to the Flokicoin community's help channel.
 Firstly in terms of structure, there is no particular concept of "flokicoinjs developers" in a sense of privileged people.
 Open source revolves around a meritocracy where contributors who help gain trust from the community.
 
@@ -11,7 +24,7 @@ We are always accepting of pull requests, but we do adhere to specific standards
 
 
 ## Communication Channels
-GitHub is the preferred method of communication between members.
+Pull requests on grasp (see "Sending a change") and the Flokicoin community's channels are the places to talk.
 
 Otherwise, in order of preference:
 * #flokicoinjs-dev:matrix.org on Matrix (A part of the #flokicoinjs-space:matrix.org "Space")
@@ -27,8 +40,7 @@ To contribute a patch, the workflow is as follows:
   1. Fork repository
   1. Create topic branch
   1. Commit patches
-  1. Push changes to your fork
-  1. Submit a pull request to https://github.com/powchain/flokicoinjs-lib
+  1. Push your branch to grasp as a pull request (see "Sending a change")
 
 [Commits should be atomic](https://en.wikipedia.org/wiki/Atomic_commit#Atomic_commit_convention) and diffs easy to read.
 

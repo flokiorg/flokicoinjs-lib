@@ -15,6 +15,7 @@ merges happen there; the GitHub copy is a read-only mirror of `main` and takes n
 4. Update it after review with `git push`; the maintainers merge it on grasp, and GitHub follows.
 
 Questions go to the Flokicoin community's help channel.
+
 Firstly in terms of structure, there is no particular concept of "flokicoinjs developers" in a sense of privileged people.
 Open source revolves around a meritocracy where contributors who help gain trust from the community.
 
@@ -37,7 +38,7 @@ This facilitates social contribution, easy testing and peer review.
 
 To contribute a patch, the workflow is as follows:
 
-  1. Fork repository
+  1. Clone it from grasp (see "Sending a change")
   1. Create topic branch
   1. Commit patches
   1. Push your branch to grasp as a pull request (see "Sending a change")

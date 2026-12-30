@@ -6,7 +6,7 @@
 <img src="./logo/logo.svg" alt="FlokicoinJS logo" width="50%" />
 
 
-[![Github CI](https://github.com/flokiorg/flokicoinjs-lib/actions/workflows/main_ci.yml/badge.svg)](https://github.com/flokiorg/flokicoinjs-lib/actions/workflows/main_ci.yml) [![NPM](https://img.shields.io/npm/v/flokicoinjs-lib.svg)](https://www.npmjs.org/package/flokicoinjs-lib) [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
+[![Github CI](https://github.com/flokiorg/flokicoinjs-lib/actions/workflows/main_ci.yml/badge.svg)](https://github.com/flokiorg/flokicoinjs-lib/actions/workflows/main_ci.yml) [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
 
 A javascript Flokicoin library for node.js and browsers. Written in TypeScript, but committing the JS files to verify.
 
@@ -56,8 +56,6 @@ Typically we support the [Node Maintenance LTS version](https://github.com/nodej
 to the ECMAScript version in which all features are fully supported by current Active Node LTS.
 However, depending on adoption among other environments (browsers etc.) we may keep the target back a year or two.
 If in doubt, see the [main_ci.yml](.github/workflows/main_ci.yml) for what versions are used by our continuous integration tests.
-
-**WARNING**: We presently don't provide any tooling to verify that the release on `npm` matches GitHub.  As such, you should verify anything downloaded by `npm` against your own verified copy.
 
 
 ## Usage

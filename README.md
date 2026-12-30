@@ -109,6 +109,9 @@ When utilizing Taproot features with flokicoinjs-lib, you may need to include an
    A version of `tiny-secp256k1` compiled to ASM.js directly from the WASM version, potentially better supported in browsers. This is the slowest option.
 2. `@bitcoinerlab/secp256k1`
    Another alternative library for ECC functionality. This requires access to the global `BigInt` primitive.
+
+Both come from the Bitcoin projects bitcoinjs and bitcoinerlab, not from us.
+
 For advantages and detailed comparison of these libraries, visit: [tiny-secp256k1 GitHub page](https://github.com/bitcoinjs/tiny-secp256k1).
 
 **NOTE**: We use Node Maintenance LTS features, if you need strict ES5, use [`--transform babelify`](https://github.com/babel/babelify) in conjunction with your `browserify` step (using an [`es2015`](https://babeljs.io/docs/plugins/preset-es2015/) preset).

@@ -41,12 +41,14 @@ Our community is on Nostr, and [the way in opens soon](https://docs.flokicoin.or
 
 ## Installation
 ``` bash
-npm install flokicoinjs-lib
+npm install github:flokiorg/flokicoinjs-lib#v7.1.1
 # optionally, install a key derivation library as well
 npm install ecpair bip32
 # ecpair is the ECPair class for single keys
 # bip32 is for generating HD keys
 ```
+
+Install it from this repository at the tag `v7.1.1`, as the Lokihub frontend does. The `flokicoinjs-lib` package on npm is not ours and is not published from this repository: do not install it from npm.
 
 Previous versions of the library included classes for key management (ECPair, HDNode(->"bip32")) but now these have been separated into different libraries. This lowers the bundle size significantly if you don't need to perform any crypto functions (converting private to public keys and deriving HD keys).
 
@@ -91,7 +93,7 @@ The recommended method of using `flokicoinjs-lib` in your browser is through [br
 If you'd like to use a different (more modern) build tool than `browserify`, you can compile just this library and its dependencies into a single JavaScript file:
 
 ```sh
-$ npm install flokicoinjs-lib browserify
+$ npm install github:flokiorg/flokicoinjs-lib#v7.1.1 browserify
 $ npx browserify --standalone flokicoin -o flokicoinjs-lib.js <<< "module.exports = require('flokicoinjs-lib');"
 ```
 

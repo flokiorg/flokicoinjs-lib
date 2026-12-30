@@ -35,11 +35,7 @@ We are always accepting of pull requests, but we do adhere to specific standards
 
 
 ## Communication Channels
-Pull requests on grasp (see "Sending a change") and the Flokicoin community's channels are the places to talk.
-
-Otherwise, in order of preference:
-* #flokicoinjs-dev:matrix.org on Matrix (A part of the #flokicoinjs-space:matrix.org "Space")
-* #flokicoinjs on libera.chat IRC
+Send changes as pull requests on GitHub (see "Sending a change"). Our community is on Nostr, and [the way in opens soon](https://docs.flokicoin.org/join).
 
 
 ## Workflow
@@ -48,10 +44,10 @@ This facilitates social contribution, easy testing and peer review.
 
 To contribute a patch, the workflow is as follows:
 
-  1. Clone it from grasp (see "Sending a change")
+  1. Fork and clone it on GitHub (see "Sending a change")
   1. Create topic branch
   1. Commit patches
-  1. Push your branch to grasp as a pull request (see "Sending a change")
+  1. Push your branch and open a pull request on GitHub (see "Sending a change")
 
 [Commits should be atomic](https://en.wikipedia.org/wiki/Atomic_commit#Atomic_commit_convention) and diffs easy to read.
 
@@ -92,7 +88,7 @@ Using TypeScript is for preventing bugs while writing code, as well as automatic
 Bitcoin script payment/script templates are based on community consensus,  but typically adhere to bitcoin-core node policy by default.
 
 - `flokicoinjs.script.decompile` is consensus bound only,  it does not reject based on policy.
-- `flokicoinjs.script.compile` will try to adhere to bitcoin-core `IsStandard` policies rules. (eg. minimalpush in https://github.com/powchain/flokicoinjs-lib/pull/638)
+- `flokicoinjs.script.compile` will try to adhere to bitcoin-core `IsStandard` policies rules. (eg. minimalpush in https://github.com/bitcoinjs/bitcoinjs-lib/pull/638)
 
 Any elliptic curve `sign` operations should adhere to `IsStandard` policies, like `LOW_S`, but `verify` should not reject them [by default].
 

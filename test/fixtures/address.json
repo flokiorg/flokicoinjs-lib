@@ -2,9 +2,9 @@
   "standard": [
     {
       "network": "bitcoin",
-      "version": 0,
+      "version": 35,
       "hash": "751e76e8199196d454941c45d1b3a323f1433bd6",
-      "base58check": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "base58check": "FGWP1xKhDP5RmV525TmUoEwX9mTZwp3sJn",
       "script": "OP_DUP OP_HASH160 751e76e8199196d454941c45d1b3a323f1433bd6 OP_EQUALVERIFY OP_CHECKSIG"
     },
     {
@@ -45,7 +45,7 @@
     {
       "network": "bitcoin",
       "version": 0,
-      "bech32": "BC1QW508D6QEJXTDG4Y5R3ZARVARY0C5XW7KV8F3T4",
+      "bech32": "FC1QW508D6QEJXTDG4Y5R3ZARVARY0C5XW7KKRMTT5",
       "data": "751e76e8199196d454941c45d1b3a323f1433bd6",
       "script": "OP_0 751e76e8199196d454941c45d1b3a323f1433bd6"
 
@@ -53,62 +53,62 @@
     {
       "network": "testnet",
       "version": 0,
-      "bech32": "tb1qrp33g0q5c5txsp9arysrx4k6zdkfs4nce4xj0gdcccefvpysxf3q0sl5k7",
+      "bech32": "tf1qrp33g0q5c5txsp9arysrx4k6zdkfs4nce4xj0gdcccefvpysxf3qtmut5m",
       "data": "1863143c14c5166804bd19203356da136c985678cd4d27a1b8c6329604903262",
       "script": "OP_0 1863143c14c5166804bd19203356da136c985678cd4d27a1b8c6329604903262"
     },
     {
       "network": "testnet",
       "version": 0,
-      "bech32": "tb1qqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvsesrxh6hy",
+      "bech32": "tf1qqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvses8d594p",
       "data": "000000c4a5cad46221b2a187905e5266362b99d5e91c6ce24d165dab93e86433",
       "script": "OP_0 000000c4a5cad46221b2a187905e5266362b99d5e91c6ce24d165dab93e86433"
     },
     {
       "network": "regtest",
       "version": 0,
-      "bech32": "bcrt1qjh3dnrafy8f2zszh5sdqn6c3ycfljh930yza9nt72v30dkw8mlvscn82zx",
+      "bech32": "fcrt1qjh3dnrafy8f2zszh5sdqn6c3ycfljh930yza9nt72v30dkw8mlvsn6g6y3",
       "data": "95e2d98fa921d2a14057a41a09eb112613f95cb17905d2cd7e5322f6d9c7dfd9",
       "script": "OP_0 95e2d98fa921d2a14057a41a09eb112613f95cb17905d2cd7e5322f6d9c7dfd9"
     },
     {
       "network": "regtest",
       "version": 0,
-      "bech32": "bcrt1qqqqqqqqqqqqqqahrwf6d62emdxmpq8gu3xe9au9fjwc9sxxn4k2qujfh7u",
+      "bech32": "fcrt1qqqqqqqqqqqqqqahrwf6d62emdxmpq8gu3xe9au9fjwc9sxxn4k2qhmx8ct",
       "data": "000000000000000076e37274dd2b3b69b6101d1c89b25ef0a993b05818d3ad94",
       "script": "OP_0 000000000000000076e37274dd2b3b69b6101d1c89b25ef0a993b05818d3ad94"
     },
     {
       "network": "bitcoin",
-      "bech32": "bc1p3efq8ujsj0qr5xvms7mv89p8cz0crqdtuxe9ms6grqgxc9sgsntslthf6w",
+      "bech32": "fc1p3efq8ujsj0qr5xvms7mv89p8cz0crqdtuxe9ms6grqgxc9sgsntsmz2ds5",
       "version": 1,
       "data": "8e5203f25093c03a199b87b6c39427c09f8181abe1b25dc34818106c160884d7",
       "script": "OP_1 8e5203f25093c03a199b87b6c39427c09f8181abe1b25dc34818106c160884d7"
     },
     {
       "network": "bitcoin",
-      "bech32": "BC1SW50QGDZ25J",
+      "bech32": "FC1SW50QE2JK0N",
       "version": 16,
       "data": "751e",
       "script": "OP_16 751e"
     },
     {
       "network": "bitcoin",
-      "bech32": "bc1zw508d6qejxtdg4y5r3zarvaryvaxxpcs",
+      "bech32": "fc1zw508d6qejxtdg4y5r3zarvaryvau8qj9",
       "version": 2,
       "data": "751e76e8199196d454941c45d1b3a323",
       "script": "OP_2 751e76e8199196d454941c45d1b3a323" 
     },
     {
       "network": "testnet",
-      "bech32": "tb1pqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvsesf3hn0c",
+      "bech32": "tf1pqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvsesd65vda",
       "version": 1,
       "data": "000000c4a5cad46221b2a187905e5266362b99d5e91c6ce24d165dab93e86433",
       "script": "OP_1 000000c4a5cad46221b2a187905e5266362b99d5e91c6ce24d165dab93e86433" 
     },
     {
       "network": "bitcoin",
-      "bech32": "bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqzk5jj0",
+      "bech32": "fc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqxlfkc4",
       "version": 1,
       "data": "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
       "script": "OP_1 79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798" 
@@ -116,27 +116,27 @@
   ],
   "bech32": [
     {
-      "address": "tb1qqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvsesrxh6hy",
+      "address": "tf1qqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvses8d594p",
       "version": 0,
-      "prefix": "tb",
+      "prefix": "tf",
       "data": "000000c4a5cad46221b2a187905e5266362b99d5e91c6ce24d165dab93e86433"
     },
     {
-      "address": "bc1p3efq8ujsj0qr5xvms7mv89p8cz0crqdtuxe9ms6grqgxc9sgsntslthf6w",
+      "address": "fc1p3efq8ujsj0qr5xvms7mv89p8cz0crqdtuxe9ms6grqgxc9sgsntsmz2ds5",
       "version": 1,
-      "prefix": "bc",
+      "prefix": "fc",
       "data": "8e5203f25093c03a199b87b6c39427c09f8181abe1b25dc34818106c160884d7"
     },
     {
-      "address": "bc1zw508d6qejxtdg4y5r3zarvaryvaxxpcs",
+      "address": "fc1zw508d6qejxtdg4y5r3zarvaryvau8qj9",
       "version": 2,
-      "prefix": "bc",
+      "prefix": "fc",
       "data": "751e76e8199196d454941c45d1b3a323"
     },
     {
-      "address": "BC1SW50QGDZ25J",
+      "address": "FC1SW50QE2JK0N",
       "version": 16,
-      "prefix": "bc",
+      "prefix": "fc",
       "data": "751e"
     }
   ],
@@ -151,23 +151,23 @@
         "exception": "Mixed-case string"
       },
       {
-        "address": "tb1pw508d6qejxtdg4y5r3zarquvzkan",
+        "address": "tf1pw508d6qejxtdg4y5r3zarqxnlwhc",
         "exception": "Excess padding"
       },
       {
-        "address": "bc1zw508d6qejxtdg4y5r3zarvaryvq37eag7",
+        "address": "fc1zw508d6qejxtdg4y5r3zarvaryvqtlcha7",
         "exception": "Excess padding"
       },
       {
-        "address": "tb1qrp33g0q5c5txsp9arysrx4k6zdkfs4nce4xj0gdcccefvpysxf3pjxtptv",
+        "address": "tf1qrp33g0q5c5txsp9arysrx4k6zdkfs4nce4xj0gdcccefvpysxf3pkdg7ff",
         "exception": "Non-zero padding"
       },
       {
-        "address": "bc1zw508d6qejxtdg4y5r3zarvaryvqyzf3du",
+        "address": "fc1zw508d6qejxtdg4y5r3zarvaryvq7rgmcu",
         "exception": "uses wrong encoding"
       },
       {
-        "address": "bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqh2y7hd",
+        "address": "fc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqnre6ah",
         "exception": "uses wrong encoding"
       }
     ],
@@ -223,22 +223,22 @@
       },
       {
         "exception": "has an invalid prefix",
-        "address": "BC1SW50QGDZ25J",
+        "address": "FC1SW50QE2JK0N",
         "network": {
           "bech32": "foo"
         }
       },
       {
         "exception": "has no matching Script",
-        "address": "bc1rw5uspcuh"
+        "address": "fc1rw5v5eqgn"
       },
       {
         "exception": "has no matching Script",
-        "address": "bc10w508d6qejxtdg4y5r3zarvary0c5xw7kw508d6qejxtdg4y5r3zarvary0c5xw7kw5rljs90"
+        "address": "fc10w508d6qejxtdg4y5r3zarvary0c5xw7kw508d6qejxtdg4y5r3zarvary0c5xw7kw5srplwz"
       },
       {
         "exception": "has no matching Script",
-        "address": "BC13W508D6QEJXTDG4Y5R3ZARVARY0C5XW7KN40WF2"
+        "address": "FC13W508D6QEJXTDG4Y5R3ZARVARY0C5XW7KF3A5FT"
       },
       {
         "exception": "has no matching Script",
@@ -246,33 +246,33 @@
       },
       {
         "exception": "has no matching Script",
-        "address": "bc1qqqqqqqqqqv9qus"
+        "address": "fc1qqqqqqqqqv6vkw8"
       },
       {
         "address": "tc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vq5zuyut",
         "exception": "has an invalid prefix"
       },
       {
-        "address": "bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqh2y7hd",
+        "address": "fc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqnre6ah",
         "exception": "has no matching Script"
       },
       {
-        "address": "tb1z0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqglt7rf",
+        "address": "tf1z0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqv5gppv",
         "exception": "has no matching Script",
         "network": {
           "bech32": "tb"
         }
       },
       {
-        "address": "BC1S0XLXVLHEMJA6C4DQV22UAPCTQUPFHLXM9H8Z3K2E72Q4K9HCZ7VQ54WELL",
+        "address": "FC1S0XLXVLHEMJA6C4DQV22UAPCTQUPFHLXM9H8Z3K2E72Q4K9HCZ7VQSUNA49",
         "exception": "has no matching Script"
       },
       {
-        "address": "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kemeawh",
+        "address": "fc1qw508d6qejxtdg4y5r3zarvary0c5xw7krlt8wk",
         "exception": "has no matching Script"
       },
       {
-        "address": "tb1q0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vq24jc47",
+        "address": "tf1q0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqw738hm",
         "exception": "has no matching Script",
         "network": {
           "bech32": "tb"
@@ -283,19 +283,19 @@
         "exception": "has no matching Script"
       },
       {
-        "address": "BC130XLXVLHEMJA6C4DQV22UAPCTQUPFHLXM9H8Z3K2E72Q4K9HCZ7VQ7ZWS8R",
+        "address": "FC130XLXVLHEMJA6C4DQV22UAPCTQUPFHLXM9H8Z3K2E72Q4K9HCZ7VQ6TN5DE",
         "exception": "has no matching Script"
       },
       {
-        "address": "bc1pw5dgrnzv",
+        "address": "fc1pw5avmtkg",
         "exception": "has no matching Script"
       },
       {
-        "address": "bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7v8n0nx0muaewav253zgeav",
+        "address": "fc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7v8n0nx0muaewav25z7mkkp",
         "exception": "has no matching Script"
       },
       {
-        "address": "BC1QR508D6QEJXTDG4Y5R3ZARVARYV98GJ9P",
+        "address": "FC1QR508D6QEJXTDG4Y5R3ZARVARYV9AFN05",
         "exception": "has no matching Script"
       },
       {
@@ -306,23 +306,23 @@
         }
       },
       {
-        "address": "bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7v07qwwzcrf",
+        "address": "fc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7v07q98dg97",
         "exception": "has no matching Script"
       },
       {
-        "address": "tb1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vpggkg4j",
+        "address": "tf1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vpvr4hhh",
         "exception": "has no matching Script"
       },
       {
-        "address": "bc1gmk9yu",
+        "address": "fc1a5rkpy",
         "exception": "has no matching Script"
       },
       {
-        "address": "bc1pw508d6qejxtdg4y5r3zarvary0c5xw7kw508d6qejxtdg4y5r3zarvary0c5xw7kw55h884v",
+        "address": "fc1pw508d6qejxtdg4y5r3zarvary0c5xw7kw508d6qejxtdg4y5r3zarvary0c5xw7kw58t5g7p",
         "exception": "has no matching Script"
       },
       {
-        "address": "bc1pllllllllllllllllllllllllllllllllllllllllllllallllshsdfvw2y",
+        "address": "fc1pllllllllllllllllllllllllllllllllllllllllllllallllshsfq32q7",
         "paymentException": "TypeError: Invalid pubkey for p2tr"
       }
     ]

@@ -71,7 +71,6 @@
     "varuint-bitcoin": "^2.0.0"
   },
   "devDependencies": {
-    "flokicoinjs-lib": ".",
     "@eslint/eslintrc": "^3.1.0",
     "@eslint/js": "^9.9.1",
     "@types/bs58": "^4.0.0",

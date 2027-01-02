@@ -7,7 +7,10 @@ import { describe, it } from 'mocha';
 
 import { convertScriptTree } from './payments.utils.js';
 import { LEAF_VERSION_TAPSCRIPT } from 'flokicoinjs-lib/src/payments/bip341';
-import { tapTreeToList, tapTreeFromList } from 'flokicoinjs-lib/src/psbt/bip371';
+import {
+  tapTreeToList,
+  tapTreeFromList,
+} from 'flokicoinjs-lib/src/psbt/bip371';
 import type { Taptree } from 'flokicoinjs-lib/src/types';
 import { initEccLib } from 'flokicoinjs-lib';
 import * as tools from 'uint8array-tools';
@@ -1232,7 +1235,7 @@ describe(`Psbt`, () => {
       sighashType: 1,
     });
     psbt.addOutput({
-      address: '1KRMKfeZcmosxALVYESdPNez1AP1mEtywp',
+      address: 'FQFTnU5eU62YaLDXPv6nMmBX2pQ2k585bX',
       value: 80000n,
     });
     psbt.signInput(0, alice);
@@ -1363,7 +1366,7 @@ describe(`Psbt`, () => {
 
     it('.txOutputs is exposed as a readonly clone', () => {
       const psbt = new Psbt();
-      const address = '1LukeQU5jwebXbMLDVydeH4vFSobRV9rkj';
+      const address = 'FRjs7CuAbFsG9mEN5BdncfbTH6pcHxrhso';
       const value = 100000n;
       psbt.addOutput({ address, value });
 
